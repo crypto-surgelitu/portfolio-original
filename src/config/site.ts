@@ -6,3 +6,8 @@ export const siteConfig = {
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://anthonymuhati.com",
   ogImage: process.env.NEXT_PUBLIC_DEFAULT_OG_IMAGE || "/assets/hero-mockup.webp",
 };
+
+export const projectLinks = {
+  chinaFurnitureCentre: "https://www.chinafurniturecentre.com/",
+  khansTrading: "https://khanstradingltd.com/",
+} as const;

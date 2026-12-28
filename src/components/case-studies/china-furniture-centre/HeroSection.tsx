@@ -2,8 +2,9 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
+import { projectLinks } from "@/config/site";
 
-const LIVE_URL = "https://www.chinafurniturecentre.com/";
+const LIVE_URL = projectLinks.chinaFurnitureCentre;
 
 export default function HeroSection() {
   return (

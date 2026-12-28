@@ -3,8 +3,9 @@
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
 import Link from "next/link";
+import { projectLinks } from "@/config/site";
 
-const LIVE_URL = "https://www.chinafurniturecentre.com/";
+const LIVE_URL = projectLinks.chinaFurnitureCentre;
 
 export default function CaseStudyCTA() {
   const ref = useRef(null);
