@@ -54,6 +54,56 @@ const caseStudies = [
     imageAlt: "BS1 Core ERP dashboard mockup on a desktop screen",
     href: "/work/bs1",
   },
+  {
+    id: "china-furniture-centre",
+    num: "03",
+    industry: "Manufacturing & E-commerce",
+    title: "China Furniture Centre",
+    details: [
+      {
+        label: "Discovery",
+        text: "Foshan Furniture Industry Limited is an integrated furniture company (design, manufacturing, delivery) based in Mombasa since 2012, serving the Kenyan market with resources from Foshan. It needed a digital presence that reflects its end-to-end capability and turns visitors into trade enquiries.",
+      },
+      {
+        label: "Design",
+        text: "A premium, minimalist catalog organizing home, office, and outdoor furniture into curated collections, with a \u201cDesign \u2192 Manufacturing \u2192 Delivery\u201d story section and a showroom enquiry block.",
+      },
+      {
+        label: "Outcome",
+        text: "A production site that presents the brand professionally, structures the catalog by category, and routes enquiries through WhatsApp and a contact form, giving the showroom a direct inbound channel.",
+        highlight: true,
+      },
+    ],
+    image: "/assets/china-furniture-centre.webp",
+    imageAlt:
+      "Screenshot of the China Furniture Centre website showing the About hero with a warm neutral living and dining room setting and the Foshan Furniture Industry Limited headline",
+    href: "/work/china-furniture-centre",
+  },
+  {
+    id: "khans-trading",
+    num: "04",
+    industry: "Automotive & Trading",
+    title: "Khans Trading Ltd",
+    details: [
+      {
+        label: "Discovery",
+        text: "A premium Mombasa vehicle dealership offering inspected vehicles with transparent pricing, NTSA documentation support, and trade-in services. It needed a platform that conveys trust and streamlines the buying journey.",
+      },
+      {
+        label: "Design",
+        text: "Category-based inventory browsing (SUV, Sedan, Hatchback, Pickup, Van, Luxury) plus a \u201cBrowse by make\u201d set, a clear 4-step \u201cHow buying works\u201d process, and a \u201cWhy choose us\u201d trust section (verified provenance, honest dealing, end-to-end support).",
+      },
+      {
+        label: "Outcome",
+        text: "A live dealership site that lets buyers browse by body type and make, understand the purchase process at a glance, and enquire or reserve directly via WhatsApp and phone, reducing friction from first enquiry to handover.",
+        highlight: true,
+      },
+    ],
+    image: "/assets/khans-trading.webp",
+    imageAlt:
+      "Screenshot of the Khans Trading Ltd website showing the hero headline \u201cFind the vehicle that fits your life\u201d over a black SUV with a vehicle search panel filtering by make, model, price, and body type",
+    href: "/work/khans-trading",
+  },
 ];
 
 function TimelineNode({ num }: { num: string }) {

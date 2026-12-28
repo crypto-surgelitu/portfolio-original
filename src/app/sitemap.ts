@@ -20,6 +20,8 @@ const PRIORITY_MAP: Record<string, number> = {
   "/work": 0.9,
   "/work/hippo-transfers": 0.7,
   "/work/bs1": 0.7,
+  "/work/china-furniture-centre": 0.7,
+  "/work/khans-trading": 0.7,
   "/contact": 0.8,
 };
 
@@ -30,6 +32,8 @@ const FREQ_MAP: Record<string, "monthly" | "yearly"> = {
   "/work": "monthly",
   "/work/hippo-transfers": "yearly",
   "/work/bs1": "yearly",
+  "/work/china-furniture-centre": "yearly",
+  "/work/khans-trading": "yearly",
   "/contact": "yearly",
 };
 

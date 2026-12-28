@@ -78,6 +78,83 @@ export default function FeaturedWork() {
               </Link>
             </div>
           </div>
+
+          {/* Project 3: China Furniture Centre */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div className="lg:col-span-5 order-2 lg:order-1 space-y-6">
+              <span className="text-[14px] font-semibold tracking-[0.1em] uppercase text-[#d4af37]">
+                Manufacturing &amp; E-commerce
+              </span>
+              <h3 className="font-['Hanken_Grotesk'] text-[24px] md:text-[32px] font-semibold leading-[1.25] text-[#e2e2e2]">
+                China Furniture Centre
+              </h3>
+              <p className="text-[18px] leading-[28px] font-normal text-[#A0A0A0]">
+                An end-to-end digital presence for an integrated furniture design and manufacturing company in Mombasa, featuring curated home, office, and outdoor collections with direct WhatsApp trade enquiry flows.
+              </p>
+              <Link 
+                className="text-[16px] font-semibold text-[#e2e2e2] hover:text-[#f2ca50] transition-colors duration-300 inline-flex items-center gap-2 mt-4 min-h-[44px]" 
+                href="/work/china-furniture-centre"
+              >
+                View Case Study 
+                <span className="material-symbols-outlined text-sm select-none">arrow_forward</span>
+              </Link>
+            </div>
+            
+            <div className="lg:col-span-7 order-1 lg:order-2">
+              <div className="bg-surface-elevated rounded-xl p-4 border border-border-subtle">
+                <Image 
+                  alt="Screenshot of the China Furniture Centre website showing the About hero with a warm neutral living and dining room setting and the Foshan Furniture Industry Limited headline." 
+                  className="w-full h-auto rounded shadow-2xl" 
+                  src="/assets/china-furniture-centre.webp"
+                  width={800}
+                  height={399}
+                />
+              </div>
+            </div>
+          </div>
+
+          {/* Project 4: Khans Trading Ltd */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div className="lg:col-span-7">
+              <div className="bg-surface-elevated rounded-xl p-4 border border-border-subtle">
+                <Image 
+                  alt="Screenshot of the Khans Trading Ltd website showing the hero headline &quot;Find the vehicle that fits your life&quot; over a black SUV with a vehicle search panel filtering by make, model, price, and body type." 
+                  className="w-full h-auto rounded shadow-2xl" 
+                  src="/assets/khans-trading.webp"
+                  width={800}
+                  height={399}
+                />
+              </div>
+            </div>
+            
+            <div className="lg:col-span-5 space-y-6">
+              <span className="text-[14px] font-semibold tracking-[0.1em] uppercase text-[#d4af37]">
+                Automotive &amp; Trading
+              </span>
+              <h3 className="font-['Hanken_Grotesk'] text-[24px] md:text-[32px] font-semibold leading-[1.25] text-[#e2e2e2]">
+                Khans Trading Ltd
+              </h3>
+              <p className="text-[18px] leading-[28px] font-normal text-[#A0A0A0]">
+                A premium vehicle dealership platform with curated, inspected inventory, transparent pricing, category-based browsing, and direct WhatsApp enquiry and reservation flows&mdash;supported by NTSA documentation and trade-in services.
+              </p>
+              <Link 
+                className="text-[16px] font-semibold text-[#e2e2e2] hover:text-[#f2ca50] transition-colors duration-300 inline-flex items-center gap-2 mt-4 min-h-[44px]" 
+                href="/work/khans-trading"
+              >
+                View Case Study 
+                <span className="material-symbols-outlined text-sm select-none">arrow_forward</span>
+              </Link>
+            </div>
+          </div>
+        </div>
+
+        <div className="mt-16 flex justify-center">
+          <Link
+            href="/work"
+            className="inline-flex bg-primary-container text-background-base font-button text-button px-8 py-4 rounded hover:bg-primary smooth-hover transition-all duration-300 items-center justify-center min-h-[44px]"
+          >
+            View All Work
+          </Link>
         </div>
       </div>
     </section>
