@@ -8,6 +8,7 @@ const githubUrl = process.env.NEXT_PUBLIC_GITHUB_URL || "https://github.com/anth
 
 const phoneLink = "tel:+254142725444";
 const phoneDisplay = "0142 725 444";
+const phoneRaw = "+254142725444";
 
 export const contactConfig = {
   email: `mailto:${contactEmail}`,
@@ -17,14 +18,17 @@ export const contactConfig = {
   github: githubUrl,
   phone: phoneLink,
   phoneDisplay,
+  phoneRaw,
 };
 
 /**
  * TEMPORARY CONTACT NOTICE — the WhatsApp number is currently unavailable.
- * The floating contact button routes to a phone call instead of WhatsApp chat.
+ * The floating contact button and the footer contact link route to a phone
+ * call instead of WhatsApp chat, and schema.org uses the phone number.
  *
  * TO REVERT: delete this export and restore the WhatsApp href and icon in
- * src/components/ui/FloatingWhatsApp.tsx.
+ * src/components/ui/FloatingWhatsApp.tsx and src/components/layout/Footer.tsx,
+ * and set `"telephone": contactConfig.whatsapp` in src/app/layout.tsx.
  */
 export const floatingContactNotice = {
   href: phoneLink,

@@ -118,7 +118,7 @@ const jsonLd = {
         "addressCountry": "KE",
       },
       "url": siteConfig.url,
-      "telephone": contactConfig.whatsapp,
+      "telephone": contactConfig.phoneRaw,
       "email": contactConfig.emailRaw,
       "sameAs": [
         contactConfig.linkedin,

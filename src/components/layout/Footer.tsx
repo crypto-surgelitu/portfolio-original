@@ -1,3 +1,4 @@
+import { Phone } from "lucide-react";
 import { contactConfig } from "@/config/contact";
 
 const GMAIL_URL = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(contactConfig.emailRaw)}`;
@@ -24,12 +25,10 @@ export default function Footer() {
           </a>
           <a 
             className="flex items-center gap-2 font-body-md text-body-md text-text-muted hover:text-primary transition-colors duration-300 min-h-[44px] py-2.5" 
-            href={contactConfig.whatsapp}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={contactConfig.phone}
           >
-            <span className="material-symbols-outlined text-[20px]">chat</span>
-            WhatsApp
+            <Phone className="w-5 h-5" strokeWidth={2} aria-hidden="true" />
+            Call {contactConfig.phoneDisplay}
           </a>
           <a 
             className="flex items-center gap-2 font-body-md text-body-md text-text-muted hover:text-primary transition-colors duration-300 min-h-[44px] py-2.5" 
