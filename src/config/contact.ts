@@ -6,10 +6,28 @@ const whatsappMessage =
 const linkedinUrl = process.env.NEXT_PUBLIC_LINKEDIN_URL || "https://linkedin.com/in/anthony-muhati";
 const githubUrl = process.env.NEXT_PUBLIC_GITHUB_URL || "https://github.com/anthony-muhati";
 
+const phoneLink = "tel:+254142725444";
+const phoneDisplay = "0142 725 444";
+
 export const contactConfig = {
   email: `mailto:${contactEmail}`,
   emailRaw: contactEmail,
   whatsapp: `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`,
   linkedin: linkedinUrl,
   github: githubUrl,
+  phone: phoneLink,
+  phoneDisplay,
+};
+
+/**
+ * TEMPORARY CONTACT NOTICE — the WhatsApp number is currently unavailable.
+ * The floating contact button routes to a phone call instead of WhatsApp chat.
+ *
+ * TO REVERT: delete this export and restore the WhatsApp href and icon in
+ * src/components/ui/FloatingWhatsApp.tsx.
+ */
+export const floatingContactNotice = {
+  href: phoneLink,
+  tooltip: `WhatsApp temporarily down. Tap to call ${phoneDisplay}`,
+  ariaLabel: `WhatsApp is temporarily unavailable. Please reach me directly at ${phoneDisplay}.`,
 };
